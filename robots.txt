@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://btcson66-rgb.github.io/playbox/sitemap.xml
+Sitemap: https://btcson66-rgb.github.io/playbox-Public/sitemap.xml
